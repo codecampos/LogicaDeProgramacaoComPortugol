@@ -1,19 +1,19 @@
 Algoritmo "EXERCICIO34"
-// Disciplina  : [Lógica de Programação com JavaScript]
+// Disciplina  : [Lï¿½gica de Programaï¿½ï¿½o com JavaScript]
 // Professor   : Jailson Costas dos Santos
-// Descrição   : Veja o seguinte algoritmo: Faça um teste de mesa e
+// Descriï¿½ï¿½o   : Veja o seguinte algoritmo: Faï¿½a um teste de mesa e
 // complete o quadro a seguir para os seguintes valores:
-// (ESSA ATIVIDADE SERVIU APENAS PARA COPIAR O CÓDIGO, NADA MAIS)
+// (ESSA ATIVIDADE SERVIU APENAS PARA COPIAR O Cï¿½DIGO, NADA MAIS)
 // Autor(a)    : Miguel Santos Campos
 // Data atual  : 18/10/2026
 
 Var
-   // Seção de Declarações das variáveis
+   // Seï¿½ï¿½o de Declaraï¿½ï¿½es das variï¿½veis
    x, y, z: real
    resposta: caracter
 
 Inicio
-   // Seção de Comandos, procedimento, funções, operadores, etc...
+   // Seï¿½ï¿½o de Comandos, procedimento, funï¿½ï¿½es, operadores, etc...
    escreval("Digite o valor de x:")
    leia(x)
 

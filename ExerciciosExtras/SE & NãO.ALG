@@ -1,19 +1,19 @@
 Algoritmo "Se & Nao"
-// Disciplina   : [Lï¿½gica de Programaï¿½ï¿½o com JavaScript]
+// Disciplina   : [Lógica de Programação com JavaScript]
 // Professor   : Jailson Costa dos Santos
-// Descriï¿½ï¿½o   : Exemplo estrutura de decisï¿½o simples
+// Descrição   : Exemplo estrutura de decisão simples
 // Autor(a)    : Miguel Santos Campos
 // Data atual  : 02/09/2026
 Var
-// Seï¿½ï¿½o de Declaraï¿½ï¿½es das variï¿½veis 
+// Seção de Declarações das variáveis 
 idade:inteiro
 
 Inicio
-// Seï¿½ï¿½o de Comandos, procedimento, funï¿½ï¿½es, operadores, etc... 
+// Seção de Comandos, procedimento, funções, operadores, etc... 
 Escreval("Digite a sua idade: ")
 Leia(idade)
 se idade<18 entao
-   Escreval("ï¿½ menor de idade")
+   Escreval("É menor de idade")
 fimse
 
 Fimalgoritmo
